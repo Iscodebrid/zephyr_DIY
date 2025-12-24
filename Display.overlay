@@ -1,0 +1,11 @@
+/ {
+    chosen {
+        zephyr,display = &sdl_display;
+    };
+};
+
+&sdl_display {
+    status = "okay";
+    width = <240>;
+    height = <240>;
+};
